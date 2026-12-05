@@ -1,7 +1,7 @@
 {
   "services": [
     {
-      "usuarioId": "1",
+      "usuarioId": "4",
       "nombre": "Instalación de ventilador de techo",
       "descripcion": "Instalo el ventilador que ya tienes en casa, ajusto las aspas y compruebo que funcionen todas las velocidades.",
       "precio": 25,
@@ -249,6 +249,38 @@
       "nombre": "Pintura",
       "descripcion": "Pintura de interiores, exteriores y acabados decorativos.",
       "activo": true
+    }
+  ],
+  "requests": [
+    {
+      "usuarioId": "3",
+      "servicioId": "mAjiP0Rtrp4",
+      "descripcion": "sdddddddddddddddddddddddddddddddd",
+      "ubicacion": "SUBURBIO",
+      "fechaSolicitud": "2026-12-05",
+      "fechaServicio": "2026-12-24",
+      "estado": "Pendiente",
+      "id": 1
+    },
+    {
+      "usuarioId": "60Scwc0JyoM",
+      "servicioId": "sMM0iJNmv_o",
+      "descripcion": "dsssssssssssssssssssssssss",
+      "ubicacion": "Urdesa",
+      "fechaSolicitud": "2026-12-05",
+      "fechaServicio": "2026-12-04",
+      "estado": "Aceptada",
+      "id": 2
+    },
+    {
+      "usuarioId": "5",
+      "servicioId": "IAzIKQWAihw",
+      "descripcion": "sssssssssssssssss",
+      "ubicacion": "Nobol",
+      "fechaSolicitud": "2026-12-05",
+      "fechaServicio": "2026-12-06",
+      "estado": "Pendiente",
+      "id": 3
     }
   ]
 }
