@@ -1,0 +1,99 @@
+<header class="barra-superior">
+  <div class="barra-contenido">
+    <a class="marca" routerLink="/inicio" (click)="cerrarMenu()" aria-label="OficioConecta, ir al inicio">
+      <img src="/images/logo.svg" alt="" width="44" height="44" />
+      <span>OficioConecta</span>
+    </a>
+
+    <nav class="navegacion navegacion-escritorio" aria-label="Navegación principal">
+      <a
+        routerLink="/inicio"
+        routerLinkActive="enlace-activo"
+        [routerLinkActiveOptions]="{ exact: true }"
+        ariaCurrentWhenActive="page"
+        (click)="cerrarMenu()"
+      >
+        Inicio
+      </a>
+      <a routerLink="/servicios" routerLinkActive="enlace-activo" ariaCurrentWhenActive="page" (click)="cerrarMenu()">Servicios</a>      <a aria-disabled="true">Profesionales</a>
+      <a aria-disabled="true">Opiniones y calificaciones</a>
+    </nav>
+
+    <div class="acciones acciones-escritorio">
+      <a matButton="outlined"
+        class="boton-administracion"
+        routerLink="/administracion"
+        (click)="cerrarMenu()">
+
+        <i class="fa-solid fa-gear" aria-hidden="true"></i>
+
+        <span>Administración</span>
+
+      </a>
+      <a
+        matButton="filled"
+        class="boton-sesion"
+        routerLink="/login"
+        (click)="cerrarMenu()">
+
+        <i class="fa-solid fa-user" aria-hidden="true"></i>
+
+        <span>Iniciar sesión</span>
+
+      </a>
+    </div>
+
+    <button
+      matIconButton
+      class="boton-menu"
+      type="button"
+      [attr.aria-expanded]="menuAbierto"
+      aria-controls="menu-movil"
+      [attr.aria-label]="menuAbierto ? 'Cerrar menú' : 'Abrir menú'"
+      (click)="alternarMenu()"
+    >
+      <i class="fa-solid" [class.fa-xmark]="menuAbierto" [class.fa-bars]="!menuAbierto" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <div class="menu-movil-contenido" id="menu-movil" [hidden]="!menuAbierto">
+    <nav class="navegacion navegacion-movil" aria-label="Navegación móvil">
+      <a
+        routerLink="/inicio"
+        routerLinkActive="enlace-activo"
+        [routerLinkActiveOptions]="{ exact: true }"
+        ariaCurrentWhenActive="page"
+        (click)="cerrarMenu()"
+      >
+        Inicio
+      </a>
+      <a aria-disabled="true">Servicios</a>
+      <a aria-disabled="true">Profesionales</a>
+      <a aria-disabled="true">Opiniones y calificaciones</a>
+    </nav>
+
+    <div class="acciones acciones-movil">
+      <a matButton="outlined"
+        class="boton-administracion"
+        routerLink="/administracion"
+        (click)="cerrarMenu()">
+
+        <i class="fa-solid fa-gear" aria-hidden="true"></i>
+
+        <span>Administración</span>
+
+      </a>
+      <a
+        matButton="filled"
+        class="boton-sesion"
+        routerLink="/login"
+        (click)="cerrarMenu()">
+
+        <i class="fa-solid fa-user" aria-hidden="true"></i>
+
+        <span>Iniciar sesión</span>
+
+      </a>
+    </div>
+  </div>
+</header>

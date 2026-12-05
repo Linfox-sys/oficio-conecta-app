@@ -1,0 +1,49 @@
+<app-header></app-header>
+
+<main class="catalogo">
+    <header class="encabezado">
+        <h1>Servicios </h1>
+        <p>
+            ¿Que necesitas para tu hogar? Ya sea reparar una fuga, instalar un ventilador
+            o encontrar a alguien que trabaje la madera, aqui puedes buscar por oficio,
+            ciudad o sector. Revisa qué incluye cada servicio, consulta su precio y habla
+            directamente con el profesional para contarle lo que necesitas y acordar los detalles.
+        </p>
+    </header>
+
+    <section class="filtros" aria-label="Filtros de servicios">
+        <label>
+            Servicio o profesional
+            <input type="search" placeholder="Ejemplo: ventilador" #texto (input)="busqueda.set(texto.value)">
+        </label>
+
+        <label>
+            Oficio
+            <select #oficio (change)="oficioElegido.set(oficio.value)">
+                <option value="">Todos los oficios</option>
+                @for (item of oficios(); track item.id) {
+                <option [value]="item.nombre">{{ item.nombre }}</option>
+                }
+            </select>
+        </label>
+
+        <label>
+            Ubicación
+            <input type="search" placeholder="Ciudad o sector" #zona (input)="ubicacion.set(zona.value)">
+        </label>
+    </section>
+
+    @if (cargando()) {
+    <p role="status">Cargando servicios…</p>
+    } @else if (error()) {
+    <p role="alert">{{ error() }}</p>
+    } @else {
+    <section class="tarjetas" aria-label="Servicios disponibles">
+        @for (servicio of resultados(); track servicio.id) {
+        <app-service-card [servicio]="servicio"></app-service-card>
+        } @empty {
+        <p>No se encontraron servicios disponibles con esos filtros.</p>
+        }
+    </section>
+    }
+</main>

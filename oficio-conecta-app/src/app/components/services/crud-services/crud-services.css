@@ -1,0 +1,119 @@
+:host {
+    display: block;
+    padding: 2rem 1rem;
+}
+
+section {
+    max-width: 68rem;
+    margin: 0 auto;
+    padding: clamp(1rem, 3vw, 2rem);
+    background: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 1rem;
+    overflow-x: auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.75rem 1rem;
+}
+
+h1 {
+    margin: 0;
+    color: var(--color-cafe);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.fila-busqueda > button {
+    --mat-button-filled-container-color: var(--color-mostaza);
+    --mat-button-filled-label-text-color: var(--color-cafe);
+    --mat-button-filled-container-shape: 0.65rem;
+    flex-shrink: 0;
+}
+
+section>label,
+section>input,
+section>p,
+section>table {
+    grid-column: 1 / -1;
+}
+
+label {
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+#buscar-servicio {
+    width: min(100%, 30rem);
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 0.6rem;
+    color: var(--color-cafe);
+    font: inherit;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--color-cafe);
+}
+
+caption {
+    padding: 1rem 0 0.75rem;
+    text-align: left;
+    font-weight: 700;
+}
+
+th,
+td {
+    padding: 0.8rem;
+    border-bottom: 1px solid var(--color-borde);
+    text-align: left;
+}
+
+th {
+    background: var(--color-crema);
+}
+
+tbody tr:hover {
+    background: var(--color-fondo);
+}
+
+td button {
+    --mat-button-text-label-text-color: var(--color-cafe);
+}
+
+td button:last-child {
+    --mat-button-text-label-text-color: #a12c27;
+}
+
+p[role="status"] {
+    margin: 0.5rem 0;
+    color: var(--color-cafe);
+}
+
+@media (max-width: 650px) {
+    section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    section>button {
+        justify-self: start;
+    }
+
+    table {
+        min-width: 37rem;
+    }
+}
+
+.fila-busqueda {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.fila-busqueda input {
+    flex: 1;
+    min-width: 0;
+}

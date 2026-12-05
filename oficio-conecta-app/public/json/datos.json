@@ -1,0 +1,254 @@
+{
+  "services": [
+    {
+      "usuarioId": "1",
+      "nombre": "Instalación de ventilador de techo",
+      "descripcion": "Instalo el ventilador que ya tienes en casa, ajusto las aspas y compruebo que funcionen todas las velocidades.",
+      "precio": 25,
+      "disponible": true,
+      "fechaRegistro": "2026-12-04",
+      "id": "mAjiP0Rtrp4"
+    },
+    {
+      "usuarioId": "3",
+      "nombre": "Reparación de fugas de agua",
+      "descripcion": "Reviso la fuga debajo del lavamanos o fregadero. El precio incluye el ajuste de las conexiones y la prueba de agua.",
+      "precio": 20,
+      "disponible": true,
+      "fechaRegistro": "2026-12-04",
+      "id": "a53_9nkczds"
+    },
+    {
+      "usuarioId": "4",
+      "nombre": "Reparación de sillas de madera",
+      "descripcion": "Refuerzo las uniones y ajusto las patas de una silla para que vuelva a quedar firme. Precio por silla.",
+      "precio": 15,
+      "disponible": true,
+      "fechaRegistro": "2026-12-04",
+      "id": "L30-XI2JuNM"
+    },
+    {
+      "usuarioId": "5",
+      "nombre": "Limpieza de cocina",
+      "descripcion": "Limpio el mesón, el fregadero, la superficie de la cocina y el exterior de los gabinetes.",
+      "precio": 30,
+      "disponible": true,
+      "fechaRegistro": "2026-12-04",
+      "id": "sMM0iJNmv_o"
+    },
+    {
+      "usuarioId": "7",
+      "nombre": "Resane de paredes interiores",
+      "descripcion": "Relleno agujeros de clavos y pequeñas grietas. Lijo la superficie para dejarla lista para pintar.",
+      "precio": 35,
+      "disponible": true,
+      "fechaRegistro": "2026-12-04",
+      "id": "IAzIKQWAihw"
+    }
+  ],
+  "users": [
+    {
+      "id": "2",
+      "cedula": "0900000002",
+      "contrasena": "demo123",
+      "nombre": "María",
+      "apellido": "Rodríguez",
+      "correo": "maria@example.com",
+      "telefono": "0990000002",
+      "ubicacion": "Guayaquil",
+      "imagenPerfil": "images/users/maria.jpg",
+      "activo": true,
+      "fechaRegistro": "2026-11-16"
+    },
+    {
+      "id": "3",
+      "cedula": "0900000003",
+      "contrasena": "demo123",
+      "nombre": "Luis",
+      "apellido": "Ramírez",
+      "correo": "luis@example.com",
+      "telefono": "0990000003",
+      "ubicacion": "Durán",
+      "imagenPerfil": "images/users/luis.jpg",
+      "activo": true,
+      "fechaRegistro": "2026-11-17",
+      "descripcionProfesional": "Profesional dedicado a la instalación y reparación de tuberías y sistemas de agua.",
+      "oficioId": 2,
+      "horarioAtencion": "Lunes a viernes de 07:00 a 17:00",
+      "aniosExperiencia": 10,
+      "disponibilidad": true,
+      "sectoresAtencion": [
+        "Durán",
+        "Guayaquil Sur",
+        "Guayaquil Centro"
+      ],
+      "certificaciones": [
+        "Instalaciones hidrosanitarias"
+      ]
+    },
+    {
+      "id": "4",
+      "cedula": "0900000004",
+      "contrasena": "demo123",
+      "nombre": "José",
+      "apellido": "Torres",
+      "correo": "jose@example.com",
+      "telefono": "0990000004",
+      "ubicacion": "Daule",
+      "imagenPerfil": "images/users/jose.jpg",
+      "activo": true,
+      "fechaRegistro": "2026-11-18",
+      "descripcionProfesional": "Carpintero especializado en fabricación, restauración y reparación de muebles.",
+      "oficioId": 3,
+      "horarioAtencion": "Lunes a sábado de 09:00 a 17:00",
+      "aniosExperiencia": 6,
+      "disponibilidad": true,
+      "sectoresAtencion": [
+        "Daule",
+        "Samborondón",
+        "Guayaquil Norte"
+      ],
+      "certificaciones": [
+        "Carpintería y ebanistería"
+      ]
+    },
+    {
+      "id": "5",
+      "cedula": "0900000005",
+      "contrasena": "demo123",
+      "nombre": "Ana",
+      "apellido": "López",
+      "correo": "ana@example.com",
+      "telefono": "0990000005",
+      "ubicacion": "Guayaquil",
+      "imagenPerfil": "images/users/ana.jpg",
+      "activo": true,
+      "fechaRegistro": "2026-11-19",
+      "descripcionProfesional": "Ofrezco servicios de limpieza y mantenimiento de hogares, oficinas y departamentos.",
+      "oficioId": 4,
+      "horarioAtencion": "Lunes a sábado de 08:00 a 16:00",
+      "aniosExperiencia": 4,
+      "disponibilidad": true,
+      "sectoresAtencion": [
+        "Guayaquil Norte",
+        "Guayaquil Sur",
+        "Samborondón"
+      ],
+      "certificaciones": []
+    },
+    {
+      "id": "6",
+      "cedula": "0900000006",
+      "contrasena": "demo123",
+      "nombre": "Miguel",
+      "apellido": "Vera",
+      "correo": "miguel@example.com",
+      "telefono": "0990000006",
+      "ubicacion": "Samborondón",
+      "imagenPerfil": "images/users/miguel.jpg",
+      "activo": true,
+      "fechaRegistro": "2026-11-20"
+    },
+    {
+      "id": "7",
+      "cedula": "0900000007",
+      "contrasena": "demo123",
+      "nombre": "Pedro",
+      "apellido": "Castro",
+      "correo": "pedro@example.com",
+      "telefono": "0990000007",
+      "ubicacion": "Guayaquil",
+      "imagenPerfil": "images/users/pedro.jpg",
+      "activo": true,
+      "fechaRegistro": "2026-11-21",
+      "descripcionProfesional": "Maestro de obra con experiencia en construcción, remodelación y acabados.",
+      "oficioId": 5,
+      "horarioAtencion": "Lunes a viernes de 07:00 a 16:00",
+      "aniosExperiencia": 12,
+      "disponibilidad": false,
+      "sectoresAtencion": [
+        "Guayaquil",
+        "Durán",
+        "Daule"
+      ],
+      "certificaciones": [
+        "Construcción y albañilería",
+        "Seguridad en obras de construcción"
+      ]
+    },
+    {
+      "id": "8",
+      "cedula": "0900000008",
+      "contrasena": "demo123",
+      "nombre": "Jorge",
+      "apellido": "Morales",
+      "correo": "jorge@example.com",
+      "telefono": "0990000008",
+      "ubicacion": "Guayaquil",
+      "imagenPerfil": "images/users/jorge.jpg",
+      "activo": false,
+      "fechaRegistro": "2026-11-22",
+      "descripcionProfesional": "Especialista en pintura de interiores, exteriores y acabados decorativos.",
+      "oficioId": 6,
+      "horarioAtencion": "Lunes a sábado de 08:00 a 17:00",
+      "aniosExperiencia": 5,
+      "disponibilidad": false,
+      "sectoresAtencion": [
+        "Guayaquil Norte",
+        "Guayaquil Centro"
+      ],
+      "certificaciones": []
+    },
+    {
+      "cedula": "0900040001",
+      "contrasena": "123456",
+      "nombre": "Samuel",
+      "apellido": "De Luque",
+      "correo": "samuel@example.com",
+      "telefono": "0990000001",
+      "ubicacion": "Daule",
+      "imagenPerfil": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhU1wN24q4FZhDcpG0V7wMLLpAxhZtZlg80hcUUkvKqTTq8SnVKYQHBeJ2gpo1iAIcjnt_NHU2LsSor-8Z54d9DuwUXvLjDY79qFe8vg&s=10",
+      "activo": true,
+      "fechaRegistro": "2026-12-05",
+      "id": "60Scwc0JyoM"
+    }
+  ],
+  "oficios": [
+    {
+      "id": "1",
+      "nombre": "Electricidad",
+      "descripcion": "Instalación, mantenimiento y reparación de sistemas eléctricos.",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Gasfitería",
+      "descripcion": "Instalación y reparación de tuberías, griferías y sistemas de agua.",
+      "activo": true
+    },
+    {
+      "id": "3",
+      "nombre": "Carpintería",
+      "descripcion": "Fabricación, instalación y reparación de muebles y estructuras de madera.",
+      "activo": true
+    },
+    {
+      "id": "4",
+      "nombre": "Limpieza",
+      "descripcion": "Limpieza y mantenimiento de hogares, oficinas y establecimientos.",
+      "activo": true
+    },
+    {
+      "id": "5",
+      "nombre": "Albañilería",
+      "descripcion": "Construcción, remodelación y reparación de estructuras y edificaciones.",
+      "activo": true
+    },
+    {
+      "id": "6",
+      "nombre": "Pintura",
+      "descripcion": "Pintura de interiores, exteriores y acabados decorativos.",
+      "activo": true
+    }
+  ]
+}

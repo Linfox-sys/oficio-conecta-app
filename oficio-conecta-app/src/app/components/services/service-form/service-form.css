@@ -1,0 +1,38 @@
+:host {
+    display: block;
+}
+
+h2[mat-dialog-title] {
+    color: var(--color-cafe);
+    font-weight: 700;
+}
+
+mat-dialog-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+}
+
+mat-form-field {
+    width: 100%;
+}
+
+mat-checkbox {
+    justify-self: start;
+}
+
+mat-dialog-actions {
+    gap: 0.5rem;
+    border-top: 1px solid var(--color-borde);
+}
+
+button[type="submit"] {
+    --mat-button-filled-container-color: var(--color-mostaza);
+    --mat-button-filled-label-text-color: var(--color-cafe);
+    --mat-button-filled-container-shape: 0.65rem;
+}
+
+p[role="alert"] {
+    margin: 0;
+    color: #a12c27;
+}

@@ -1,0 +1,165 @@
+:host {
+    display: block;
+    min-height: 100vh;
+    background: var(--color-fondo);
+}
+
+.catalogo {
+    width: min(72rem, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 1rem 0 clamp(2rem, 5vw, 4rem);
+    color: var(--color-cafe);
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.1;
+}
+
+.encabezado p,
+.tarjeta p {
+    color: var(--color-texto-secundario);
+    line-height: 1.6;
+}
+
+.filtros {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 1rem;
+    margin: 1.75rem 0;
+    padding: 1.25rem;
+    background: var(--color-crema);
+    border-radius: 0.8rem;
+}
+
+.filtros label,
+.datos {
+    display: grid;
+    gap: 0.45rem;
+}
+
+.filtros label {
+    font-weight: 600;
+}
+
+.filtros input,
+.filtros select {
+    width: 100%;
+    min-width: 0;
+    padding: 0.75rem;
+    font: inherit;
+    font-weight: 400;
+    color: var(--color-cafe);
+    background: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 0.5rem;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr));
+    gap: 1.25rem;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem;
+    background: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 0.8rem;
+}
+
+.oficio {
+    color: var(--color-texto-secundario);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.tarjeta h2 {
+    margin: 0.4rem 0;
+    font-size: 1.35rem;
+}
+
+.datos {
+    margin-bottom: 1.25rem;
+}
+
+.pie-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-borde);
+}
+
+.precio {
+    font-size: 1.25rem;
+}
+
+.contactar {
+    --mat-button-filled-container-color: var(--color-mostaza);
+    --mat-button-filled-label-text-color: var(--color-cafe);
+    --mat-button-filled-container-shape: 0.6rem;
+}
+
+@media (max-width: 700px) {
+    .filtros {
+        grid-template-columns: 1fr;
+    }
+}
+
+.catalogo {
+    width: calc(100% - 2rem);
+    max-width: none;
+    margin-inline: auto;
+}
+
+/* Los filtros, mensajes y tarjetas conservan su alineación. */
+.catalogo> :not(.encabezado) {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+}
+
+.encabezado {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: clamp(15rem, 22vw, 20rem);
+    padding: 2rem 42% 2rem clamp(1.5rem, 5vw, 5rem);
+    overflow: hidden;
+    border: 1px solid var(--color-borde);
+    border-radius: 1rem;
+    background: var(--color-crema);
+}
+
+/* La ilustración ocupa la parte derecha del encabezado. */
+.encabezado::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 0 58%;
+    background: url('/images/portada-servicios.png') right center / contain no-repeat;
+    pointer-events: none;
+}
+
+@media (max-width: 650px) {
+    .catalogo {
+        width: calc(100% - 1.5rem);
+    }
+
+    .encabezado {
+        padding: 1.5rem 1.25rem 10rem;
+    }
+
+    .encabezado::after {
+        inset: auto 0 0;
+        height: 9rem;
+        background-position: center bottom;
+    }
+}

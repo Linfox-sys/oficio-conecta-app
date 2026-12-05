@@ -1,0 +1,80 @@
+<section>
+    <h1>Gestion de servicios</h1>
+
+    <label for="buscar-servicio">Buscar por servicio o profesional</label>
+
+    <div class="fila-busqueda">
+        <input
+            id="buscar-servicio"
+            type="search"
+            placeholder="Ejemplo: ventilador"
+            #buscador
+            (input)="busqueda.set(buscador.value)">
+
+        <button
+            type="button"
+            matButton="filled"
+            (click)="abrirFormulario()"
+            [disabled]="estadoCarga() !== '' || eliminandoId() !== null">
+            Nuevo servicio
+        </button>
+    </div>
+
+    @if (mensaje()) {
+        <p role="status">{{ mensaje() }}</p>
+    }
+
+    @if (estadoCarga()) {
+        <p role="status">{{ estadoCarga() }}</p>
+    } @else {
+        <table>
+            <caption>Servicios registrados</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Servicio</th>
+                    <th scope="col">Profesional</th>
+                    <th scope="col">Precio</th>
+                    <th scope="col">Disponible</th>
+                    <th scope="col">Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @for (servicio of serviciosFiltrados(); track servicio.id) {
+                    <tr>
+                        <td>{{ servicio.nombre }}</td>
+                        <td>{{ servicio.nombreProfesional }}</td>
+                        <td>${{ servicio.precio }}</td>
+                        <td>{{ servicio.disponible ? 'Si' : 'No' }}</td>
+                        <td>
+                            <button
+                                type="button"
+                                matButton
+                                (click)="abrirFormulario(servicio)"
+                                [disabled]="eliminandoId() !== null">
+                                Editar
+                            </button>
+
+                            <button
+                                type="button"
+                                matButton
+                                (click)="eliminarServicio(servicio)"
+                                [disabled]="eliminandoId() !== null">
+                                {{ eliminandoId() === servicio.id ? 'Eliminando…' : 'Eliminar' }}
+                            </button>
+                        </td>
+                    </tr>
+                } @empty {
+                    <tr>
+                        <td colspan="5">
+                            {{ busqueda().trim()
+                                ? 'No se encontraron coincidencias.'
+                                : 'Todavia no hay servicios registrados.' }}
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</section>
