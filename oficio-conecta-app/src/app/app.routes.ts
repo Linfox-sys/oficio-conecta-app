@@ -5,6 +5,7 @@ import { AdminHome } from './components/pages/admin-home/admin-home';
 import { Login } from './components/users/login/login';
 import { CrudUsers } from './components/users/crud-users/crud-users';
 import { CrudServices } from './components/services/crud-services/crud-services';
+import { CrudRequests } from './components/requests/crud-requests/crud-requests';
 
 export const routes: Routes = [
   { path: 'inicio', component: Home },
@@ -12,11 +13,12 @@ export const routes: Routes = [
   { path: 'login', component: Login },
   { path: 'administracion', component: AdminLayout,
     children: [
-      { path: 'inicio', component: AdminHome },
-      { path: 'usuarios', component: CrudUsers},
-      { path: 'servicios', component: CrudServices},
-      { path: '', redirectTo: 'inicio', pathMatch: 'full' }
-    ]
+  { path: 'inicio', component: AdminHome },
+  { path: 'usuarios', component: CrudUsers },
+  { path: 'servicios', component: CrudServices },
+  { path: 'solicitudes', component: CrudRequests },
+  { path: '', redirectTo: 'inicio', pathMatch: 'full' }
+]
   },
   { path: '', redirectTo: 'inicio', pathMatch: 'full' },
   { path: '**', redirectTo: 'inicio' }
